@@ -6,12 +6,12 @@
             "inputSchema": {
                 "type": "object",
                 "properties": {
-                    "username": {
+                    "name": {
                         "type": "string"
                     }
                 },
                 "required": [
-                    "username"
+                    "name"
                 ]
             }
         }
