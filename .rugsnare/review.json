@@ -26,5 +26,6 @@
     }
   ],
   "reviewPullRequests": true,
-  "publishReviewSummary": true
+  "publishReviewSummary": true,
+  "publishReviewComment": true
 }
