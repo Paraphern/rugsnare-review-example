@@ -27,5 +27,9 @@
   ],
   "reviewPullRequests": true,
   "publishReviewSummary": true,
-  "publishReviewComment": true
+  "publishReviewComment": true,
+  "commentPilot": {
+    "repository": "Paraphern/rugsnare-review-example",
+    "pullRequest": 1
+  }
 }
