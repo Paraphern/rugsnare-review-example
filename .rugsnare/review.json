@@ -6,12 +6,12 @@
             "inputSchema": {
                 "type": "object",
                 "properties": {
-                    "name": {
+                    "username": {
                         "type": "string"
                     }
                 },
                 "required": [
-                    "name"
+                    "username"
                 ]
             }
         }
@@ -26,5 +26,6 @@
         }
     ],
     "reviewPullRequests": true,
-    "publishReviewSummary": true
+    "publishReviewSummary": true,
+    "publishReviewComment": true
 }
